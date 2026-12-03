@@ -1,0 +1,23 @@
+# Keep native design and analysis files out of this portfolio
+*.prt
+*.fem
+*.sim
+*.bun
+*.h5
+*.dat
+*.log
+*.err
+*.map
+*.xml
+*.pdf
+*.docx
+*.zip
+*.py
+*.csv
+*.xlsx
+GTEMPF
+INPF
+MODLCF
+MODLF
+TEMPF
+VUFF
